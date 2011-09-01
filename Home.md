@@ -1,6 +1,6 @@
 ## How to Begin ##
 
-All it takes to establish your availability for /mentoring is putting a few lines of text on the internet. If you're up for it, you might want to create whole separate page, but a sidebar works too—or even just an individual post. If you'd like to set up a quick /mentoring page and you're on [Tumblr](http://tumblr.com), I've had great luck with their [Pages](http://www.tumblr.com/docs/en/pages) feature. The most important part is just expressing your availability in whatever way makes the most sense to you and requires the least activation energy. Beginning, not formatting, is what matters.
+All it takes to establish your availability for /mentoring is putting a few lines of text on the internet. If you're up for it, you might want to create a whole separate page, but a sidebar works too—or even just an individual post. If you'd like to set up a quick /mentoring page and you're on [Tumblr](http://tumblr.com), I've had great luck with their [Pages](http://www.tumblr.com/docs/en/pages) feature. The most important part is just expressing your availability in whatever way makes the most sense to you and requires the least activation energy. Beginning, not formatting, is what matters.
 
 ## Resources ##
 
