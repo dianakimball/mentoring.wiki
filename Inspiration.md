@@ -13,3 +13,5 @@
 …to [John Stilgoe](http://www.people.fas.harvard.edu/~stilgoe/), ever a mentor.
 
 …and to [Erik](http://twitter.com/#!/sferik), for believing in me.
+
+- Diana Kimball
