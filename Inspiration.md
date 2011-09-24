@@ -14,4 +14,4 @@
 
 …and to [Erik](http://twitter.com/#!/sferik), for believing in me.
 
-- Diana Kimball
+/- Diana Kimball
