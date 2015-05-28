@@ -60,3 +60,4 @@ I highly recommend reading it and sharing it with your mentor or mentee close to
 ## What if things get complicated? ##
 
 Humans are complicated, so things sometimes get complicated, too. While /mentoring is more a constellation than an organization, I do hope we can all learn from and support one another. If you find yourself in a complex situation, please feel free to contact me personally at <mentoring@dianakimball.com> and I'll do my best to help you think through it or find someone else who can.
+##The End## 
